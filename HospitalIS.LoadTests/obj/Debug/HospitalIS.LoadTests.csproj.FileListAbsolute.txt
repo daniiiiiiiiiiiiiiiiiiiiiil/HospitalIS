@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\HospitalIS\HospitalIS.LoadTests\bin\Debug\HospitalIS.LoadTests.exe.config
+C:\Users\Admin\source\repos\HospitalIS\HospitalIS.LoadTests\bin\Debug\HospitalIS.LoadTests.exe
+C:\Users\Admin\source\repos\HospitalIS\HospitalIS.LoadTests\bin\Debug\HospitalIS.LoadTests.pdb
+C:\Users\Admin\source\repos\HospitalIS\HospitalIS.LoadTests\obj\Debug\HospitalIS.LoadTests.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\HospitalIS\HospitalIS.LoadTests\obj\Debug\HospitalIS.LoadTests.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\HospitalIS\HospitalIS.LoadTests\obj\Debug\HospitalIS.LoadTests.exe
+C:\Users\Admin\source\repos\HospitalIS\HospitalIS.LoadTests\obj\Debug\HospitalIS.LoadTests.pdb

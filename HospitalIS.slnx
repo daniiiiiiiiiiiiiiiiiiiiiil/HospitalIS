@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HospitalIS.LoadTests/HospitalIS.LoadTests.csproj" Id="7daf4cab-de3c-45b2-a4c4-08b68ba871e2" />
+  <Project Path="HospitalIS/HospitalIS.csproj" Id="a2af9c67-77dc-4638-83ed-c616459b2b7e" />
+</Solution>
